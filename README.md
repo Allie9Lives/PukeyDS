@@ -9,6 +9,8 @@
 
 Play **Drunken Goddess Reflux** (**PUKEY GODDESS SHOT TRICK** in Japan) on the AYN Thor, with both screens in use like a DS game.
 
+<p align="center"><img src="docs/images/menu.gif" width="640" alt="The PukeyDS main menu"></p>
+
 - The bottom screen has the menus, drinks, glasses and cards. Tap them, or use the controller.
 - **The app has no game files in it.** Sign in to [Steam](https://store.steampowered.com/app/4150720) with an account that owns the game, or choose your own copy.
 - Only tested on the AYN Thor.
